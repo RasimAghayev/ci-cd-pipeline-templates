@@ -1,0 +1,37 @@
+# CODEOWNERS
+
+# Global owners
+* @RasimAghayev
+
+# GitHub Actions
+github-actions/ @RasimAghayev
+
+# GitLab CI
+gitlab-ci/ @RasimAghayev
+
+# Jenkins
+jenkins/ @RasimAghayev
+
+# Azure DevOps
+azure-devops/ @RasimAghayev
+
+# CircleCI
+circleci/ @RasimAghayev
+
+# Bitbucket
+bitbucket/ @RasimAghayev
+
+# Common
+common/ @RasimAghayev
+
+# Documentation
+README.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+
+# CI/CD
+.github/workflows/ @RasimAghayev
+.gitlab-ci.yml @RasimAghayev
+
+# Security
+SECURITY.md @RasimAghayev
