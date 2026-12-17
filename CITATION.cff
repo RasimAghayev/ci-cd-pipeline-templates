@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ci-cd-pipeline-templates"
+abstract: "A comprehensive collection of CI/CD pipeline templates for GitHub Actions, GitLab CI, Jenkins, and more."
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/ci-cd-pipeline-templates"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
